@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 820" role="img" aria-label="Enterprise approval and dispatch control architecture">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#44576a"/></marker></defs>
+<rect width="1080" height="820" fill="#faf8f1"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#213241">
+<text x="40" y="46" font-size="29" font-weight="bold">A valid approval is not a valid send forever.</text>
+<text x="40" y="75" font-size="17">Enterprise reference architecture · proposed design</text>
+<rect x="35" y="115" width="1010" height="135" rx="12" fill="#e7edf0"/>
+<text x="55" y="139" font-size="16" font-weight="bold">PROPOSE AND APPROVE</text>
+<g fill="#fff" stroke="#8799a6" stroke-width="1.5"><rect x="65" y="160" width="250" height="65" rx="8"/><rect x="415" y="160" width="250" height="65" rx="8"/><rect x="765" y="160" width="250" height="65" rx="8"/></g>
+<g font-size="18" font-weight="bold" text-anchor="middle"><text x="190" y="185">Agent proposes reply</text><text x="540" y="185">Human approves</text><text x="890" y="185">Durable queue</text></g>
+<g font-size="14" text-anchor="middle"><text x="190" y="207">Exact bytes + case</text><text x="540" y="207">Evidence + policy + expiry</text><text x="890" y="207">Job + approval ID</text></g>
+<g stroke="#44576a" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M315 193H415"/><path d="M665 193H765"/></g>
+<rect x="35" y="280" width="1010" height="265" rx="12" fill="#e6f0e9" stroke="#4d7865" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="55" y="307" font-size="16" font-weight="bold">ENFORCE · SERVICE-OWNED BOUNDARY</text>
+<g fill="#fff" stroke="#8799a6" stroke-width="1.5"><rect x="65" y="340" width="275" height="94" rx="8"/><rect x="405" y="340" width="270" height="94" rx="8"/><rect x="740" y="340" width="275" height="94" rx="8"/></g>
+<g font-size="18" font-weight="bold" text-anchor="middle"><text x="202" y="368">Authoritative evidence</text><text x="540" y="368">Dispatch guard</text><text x="878" y="368">Decision ledger</text></g>
+<g font-size="14" text-anchor="middle"><text x="202" y="391">Domain + policy owners</text><text x="202" y="413">Current basis and deadlines</text><text x="540" y="391">Check payload + basis</text><text x="540" y="413">Allow or hold</text><text x="878" y="391">Reason + owner + attempt</text><text x="878" y="413">Separate provider evidence</text></g>
+<g stroke="#44576a" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M890 225V323H540V340"/><path d="M340 387H405"/><path d="M675 387H740"/><path d="M540 434V475H300V575"/><path d="M540 475H780V575"/></g>
+<text x="300" y="498" text-anchor="middle" font-size="15" font-weight="bold" fill="#21674b">ALLOW ATTEMPT</text><text x="780" y="498" text-anchor="middle" font-size="15" font-weight="bold" fill="#9b641b">HOLD FOR FRESH DECISION</text>
+<rect x="100" y="575" width="400" height="70" rx="10" fill="#e6f0e9" stroke="#4d7865" stroke-width="1.5"/><rect x="580" y="575" width="400" height="70" rx="10" fill="#f8ecd4" stroke="#a87a3c" stroke-width="1.5"/>
+<g text-anchor="middle"><text x="300" y="602" font-size="19" font-weight="bold">Restricted sending adapter</text><text x="300" y="625" font-size="15">Only authorized service identity</text><text x="780" y="602" font-size="19" font-weight="bold">Support-owned hold queue</text><text x="780" y="625" font-size="15">Fresh approval or escalation</text></g>
+<path d="M300 645V715" stroke="#a87a3c" stroke-width="2.5" stroke-dasharray="5 4" fill="none" marker-end="url(#arrow)"/><text x="320" y="676" font-size="14" fill="#80561c">Residual check/use interval</text>
+<rect x="100" y="715" width="400" height="55" rx="8" fill="#fff" stroke="#8799a6"/><text x="300" y="748" font-size="18" text-anchor="middle" font-weight="bold">External provider</text>
+<path d="M980 610H1030V100H540V160" fill="none" stroke="#a87a3c" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/><text x="780" y="700" text-anchor="middle" font-size="15">Restored source ≠ fresh decision</text>
+<text x="40" y="802" font-size="14" fill="#52616b">The guard permits an attempt; it cannot guarantee external acceptance, delivery or exactly-once behavior.</text>
+</g></svg>
